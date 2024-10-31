@@ -75,3 +75,15 @@ get_player_uuid("Sam510208")
 ## 方法
 
 本物件目前暫無方法
+
+> [!WARNING]  
+> MinePlayer 物件目前並不提供修改屬性的功能，如果嘗試修改特定屬性，可能會造成問題
+> 如果需要更改 player 物件指向的玩家，請使用以下指令：
+> ```python
+> import mineplayer as mp
+> 
+> player = mp.MinePlayer("Sam510208")
+> 
+> del player                       # 移除原有的 player 物件
+> player = mp.MinePlayer("Notch")  # 建立新的 player 物件
+> ```
