@@ -1,6 +1,6 @@
 # class MinePlayer()
 
-- **Class**：MinePlayer
+- **Class**：mineplayer.MinePlayer
 - **初始化**：MinePlayer(username: str)
 
 ## 初始化參數
